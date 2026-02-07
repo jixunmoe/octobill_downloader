@@ -1,0 +1,14 @@
+[project]
+name = "octobill_downloader"
+version = "0.1.0"
+description = "Download all your bills from Octopus Energy."
+authors = [
+    { name = "Jixun", email = "jixun.moe@gmail.com"},
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+]
+
+[project.urls]
+Repository = "https://github.com/jixunmoe/octobill_downloader"
